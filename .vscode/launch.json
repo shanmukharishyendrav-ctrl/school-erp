@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Start School ERP & Open Chrome",
+            "program": "${workspaceFolder}/school-erp/src/server.js",
+            "cwd": "${workspaceFolder}/school-erp",
+            "console": "integratedTerminal"
+        }
+    ]
+}

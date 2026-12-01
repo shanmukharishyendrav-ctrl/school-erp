@@ -1,0 +1,9 @@
+{
+  "name": "school-erp-workspace",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix school-erp start",
+    "setup": "npm --prefix school-erp run setup",
+    "test": "npm --prefix school-erp test"
+  }
+}
